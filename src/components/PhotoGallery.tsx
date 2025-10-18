@@ -9,10 +9,10 @@ interface PhotoGalleryProps {
 export function PhotoGallery({ photos }: PhotoGalleryProps) {
   const defaultPhotos = [
     // Add pictures from local storage
-    '/public/images/photo1.jpg',
-    '/public/images/photo2.jpg',
-    '/public/images/photo3.jpg',
-    '/public/images/photo4.jpg',
+    '/images/photo1.jpg',
+    '/images/photo2.jpg',
+    '/images/photo3.jpg',
+    '/images/photo4.jpg',
   ];
 
   const displayPhotos = photos || defaultPhotos;
